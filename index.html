@@ -4,6 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Invel — Alternative Rock · Cesena</title>
+  <meta name="description" content="Invel, dal romagnolo invèl: da nessuna parte. Stonati, maltagliati, umani. Il disco Cataclasi è fuori su Bandcamp." />
+  <meta property="og:title" content="Invel — Alternative Rock · Cesena" />
+  <meta property="og:description" content="Invel, dal romagnolo invèl: da nessuna parte. Stonati, maltagliati, umani. Il disco Cataclasi è fuori su Bandcamp." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://invel-band.it/" />
+  <meta property="og:image" content="https://invel-band.it/foto-band.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet" />
@@ -16,7 +22,7 @@
       --green: #1dd175;
       --gray: #1a1a1a;
       --mid: #2a2a2a;
-      --muted: #666;
+      --muted: #8c8c8c;
     }
 
     html { scroll-behavior: smooth; }
@@ -187,6 +193,22 @@
     .bio-text strong {
       color: var(--green);
       font-weight: 400;
+    }
+
+    .bio-text + .bio-text { margin-top: 1.5rem; }
+
+    .bio-text a {
+      color: var(--green);
+      text-decoration: none;
+      border-bottom: 1px solid var(--green);
+    }
+
+    .bio-photo {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin-bottom: 2.5rem;
+      border: 1px solid var(--mid);
     }
 
     /* CONCERTI */
@@ -388,13 +410,16 @@
     /* MOBILE */
     @media (max-width: 600px) {
       nav { padding: 1rem 1.5rem; }
-      .nav-links { gap: 1.2rem; }
+      .nav-links { gap: 0.8rem; }
+      .nav-links a { font-size: 0.65rem; letter-spacing: 0.5px; }
+      .nav-logo { font-size: 1.5rem; letter-spacing: 4px; }
       .hero-content { padding: 0 1.5rem 3rem; }
       section { padding: 4rem 1.5rem; }
       .music-card { flex-direction: column; }
       .contact-grid { grid-template-columns: 1fr; }
       footer { flex-direction: column; gap: 0.5rem; text-align: center; }
       .show-row { flex-wrap: wrap; }
+      .show-info { flex: 1 0 55%; }
     }
   </style>
 </head>
@@ -416,26 +441,29 @@
     <div class="hero-content">
       <p class="hero-tag">Alternative Rock · Cesena</p>
       <h1 class="hero-title">INVEL</h1>
-      <p class="hero-sub"><em>"che non va da nessuna parte"</em>
+      <p class="hero-sub"><em>"che non va da nessuna parte"</em></p>
     </div>
   </div>
 
   <section id="bio">
     <p class="section-label">Bio</p>
-    <p class="bio-text">
-      <strong>Invel</strong> — "che non va da nessuna parte". Brani registrati, mixati e prodotti in totale indipendenza. Nessuna direzione prestabilita.
-    </p>
+    <img src="foto-band.jpg" alt="Gli Invel, di notte, seduti a un tavolino" class="bio-photo" width="1306" height="980" />
+    <p class="bio-text"><strong>Invel</strong>, dal romagnolo <em>invèl</em>: da nessuna parte.</p>
+    <p class="bio-text">Un anno di prove in due, chitarra e batteria, senza prospettive. Solo il bisogno di farlo. Poi siamo diventati una band, e non andiamo invèl lo stesso.</p>
+    <p class="bio-text">Stonati, maltagliati, umani. Registrati quasi tutti in un salotto.</p>
+    <p class="bio-text">Cerchiamo posti dove suonare: <a href="mailto:booking@invel-band.it">booking@invel-band.it</a></p>
   </section>
 
   <section id="concerti">
     <p class="section-label">Concerti</p>
     <div class="shows-list">
-      <div class="show-row show-tba">
-        <div class="show-date">TBA</div>
+      <div class="show-row">
+        <div class="show-date">Invèl</div>
         <div class="show-info">
-          <div class="show-venue">Da annunciare</div>
-          <div class="show-city">Estate 2026</div>
+          <div class="show-venue">Nessuna data, per ora</div>
+          <div class="show-city">Avete un posto? Veniamo lì.</div>
         </div>
+        <a href="mailto:booking@invel-band.it" class="show-btn">Scriveteci</a>
       </div>
     </div>
   </section>
@@ -448,8 +476,8 @@
       </div>
       <div class="music-info">
         <div class="music-title">Cataclasi</div>
-        <div class="music-meta">5 brani · momentaneamente un solo brano disponibile</div>
-        <a href="https://invel.bandcamp.com" target="_blank" class="music-link">Ascolta su Bandcamp →</a>
+        <div class="music-meta">5 brani · fuori ora · a breve anche in cassetta</div>
+        <a href="https://invel.bandcamp.com/album/cataclasi" target="_blank" class="music-link">Ascolta su Bandcamp →</a>
       </div>
     </div>
   </section>
